@@ -1,0 +1,1832 @@
+{
+ "01-01": {
+  "baslik": "Yılbaşı",
+  "yazi": "Yeni yıl sağlık, huzur ve güzel haberler getirsin.",
+  "ara": "new year celebration"
+ },
+ "01-02": {
+  "baslik": "1959: Luna 1 fırlatıldı",
+  "yazi": "Ay'ın yakınından geçen ilk uzay aracı.",
+  "ara": "moon"
+ },
+ "01-03": {
+  "baslik": "1959: Alaska eyalet oldu",
+  "yazi": "ABD'nin 49. eyaleti.",
+  "ara": "alaska mountains"
+ },
+ "01-04": {
+  "baslik": "Dünya Braille Günü",
+  "yazi": "Parmak uçlarıyla bilgiye açılan kapı.",
+  "ara": "braille reading"
+ },
+ "01-05": {
+  "baslik": "1933: Golden Gate'in yapımı başladı",
+  "yazi": "Dünyanın en ünlü köprülerinden biri.",
+  "ara": "golden gate bridge"
+ },
+ "01-06": {
+  "baslik": "1838: Telgraf ilk kez tanıtıldı",
+  "yazi": "Samuel Morse'un sistemiyle mesajlar hızlandı.",
+  "ara": "vintage telegraph"
+ },
+ "01-07": {
+  "baslik": "1610: Galileo Jüpiter'in uydularını gördü",
+  "yazi": "Gökyüzüne bakışımız değişti.",
+  "ara": "jupiter telescope"
+ },
+ "01-08": {
+  "baslik": "1942: Stephen Hawking doğdu",
+  "yazi": "Evreni merak etmeyi sevdiren fizikçi.",
+  "ara": "galaxy stars"
+ },
+ "01-09": {
+  "baslik": "2007: İlk iPhone tanıtıldı",
+  "yazi": "Cebimizdeki dünya değişmeye başladı.",
+  "ara": "smartphone hand"
+ },
+ "01-10": {
+  "baslik": "Çalışan Gazeteciler Günü",
+  "yazi": "Doğru haber için emek veren herkese teşekkürler.",
+  "ara": "journalist camera"
+ },
+ "01-11": {
+  "baslik": "1922: İlk insülin iğnesi yapıldı",
+  "yazi": "Milyonlarca hayatı değiştiren adım.",
+  "ara": "medicine laboratory"
+ },
+ "01-12": {
+  "baslik": "1876: Jack London doğdu",
+  "yazi": "Vahşetin Çağrısı'nın yazarı.",
+  "ara": "husky snow"
+ },
+ "01-13": {
+  "baslik": "1930: Mickey Mouse gazetelerde",
+  "yazi": "İlk çizgi bandı yayımlandı.",
+  "ara": "comic drawing"
+ },
+ "01-14": {
+  "baslik": "2005: Huygens Titan'a indi",
+  "yazi": "Satürn'ün uydusundan ilk yüzey görüntüleri.",
+  "ara": "saturn planet"
+ },
+ "01-15": {
+  "baslik": "1902: Nâzım Hikmet doğdu",
+  "yazi": "Şiirleri hâlâ dillerde.",
+  "ara": "poetry book"
+ },
+ "01-16": {
+  "baslik": "1920: Milletler Cemiyeti toplandı",
+  "yazi": "Konseyin ilk toplantısı Paris'te yapıldı.",
+  "ara": "world map"
+ },
+ "01-17": {
+  "baslik": "1706: Benjamin Franklin doğdu",
+  "yazi": "Paratonerin mucidi.",
+  "ara": "lightning"
+ },
+ "01-18": {
+  "baslik": "1778: Cook Hawaii'ye ulaştı",
+  "yazi": "Büyük Okyanus'ta yeni bir rota.",
+  "ara": "hawaii beach"
+ },
+ "01-19": {
+  "baslik": "1736: James Watt doğdu",
+  "yazi": "Buhar makinesini geliştiren mühendis.",
+  "ara": "steam engine"
+ },
+ "01-20": {
+  "baslik": "1930: Buzz Aldrin doğdu",
+  "yazi": "Ay'da yürüyen ikinci insan.",
+  "ara": "astronaut"
+ },
+ "01-21": {
+  "baslik": "1976: Concorde yolcu taşımaya başladı",
+  "yazi": "Sesten hızlı yolculuk dönemi.",
+  "ara": "airplane sunset"
+ },
+ "01-22": {
+  "baslik": "1561: Francis Bacon doğdu",
+  "yazi": "Deneye dayalı bilimin öncülerinden.",
+  "ara": "old library"
+ },
+ "01-23": {
+  "baslik": "1960: Okyanusun en derinine iniş",
+  "yazi": "Trieste, Mariana Çukuru'na ulaştı.",
+  "ara": "deep ocean"
+ },
+ "01-24": {
+  "baslik": "Uluslararası Eğitim Günü",
+  "yazi": "Öğrenmek herkesin hakkı.",
+  "ara": "classroom books"
+ },
+ "01-25": {
+  "baslik": "1924: İlk Kış Olimpiyatları",
+  "yazi": "Oyunlar Chamonix'de başladı.",
+  "ara": "ski mountains"
+ },
+ "01-26": {
+  "baslik": "1926: Televizyon tanıtıldı",
+  "yazi": "John Logie Baird ilk gösterimlerinden birini yaptı.",
+  "ara": "vintage television"
+ },
+ "01-27": {
+  "baslik": "Holokost Kurbanlarını Anma Günü",
+  "yazi": "Unutmamak, tekrarlanmaması için.",
+  "ara": "memorial candle"
+ },
+ "01-28": {
+  "baslik": "1958: LEGO tuğlasının patenti",
+  "yazi": "Hayal gücünün yapı taşı.",
+  "ara": "toy bricks"
+ },
+ "01-29": {
+  "baslik": "1886: Otomobil patenti alındı",
+  "yazi": "Karl Benz yeni bir çağ başlattı.",
+  "ara": "vintage car"
+ },
+ "01-30": {
+  "baslik": "1969: Beatles'ın çatı konseri",
+  "yazi": "Grubun son canlı performansı.",
+  "ara": "rock band rooftop"
+ },
+ "01-31": {
+  "baslik": "1958: Explorer 1 uzayda",
+  "yazi": "ABD'nin ilk uydusu fırlatıldı.",
+  "ara": "rocket launch"
+ },
+ "02-01": {
+  "baslik": "Oxford Sözlüğü'nün ilk fasikülü çıktı",
+  "yazi": "Tarihte bugün, yıl 1884.",
+  "ara": "dictionary"
+ },
+ "02-02": {
+  "baslik": "James Joyce doğdu",
+  "yazi": "Tarihte bugün, yıl 1882.",
+  "ara": "old books"
+ },
+ "02-03": {
+  "baslik": "Besteci Mendelssohn doğdu",
+  "yazi": "Tarihte bugün, yıl 1809.",
+  "ara": "violin"
+ },
+ "02-04": {
+  "baslik": "Dünya Kanser Günü",
+  "yazi": "Erken teşhis hayat kurtarır.",
+  "ara": "holding hands hope"
+ },
+ "02-05": {
+  "baslik": "Chaplin'in Modern Zamanlar filmi gösterime girdi",
+  "yazi": "Tarihte bugün, yıl 1936.",
+  "ara": "film reel"
+ },
+ "02-06": {
+  "baslik": "II. Elizabeth tahta çıktı",
+  "yazi": "Tarihte bugün, yıl 1952.",
+  "ara": "royal crown"
+ },
+ "02-07": {
+  "baslik": "Charles Dickens doğdu",
+  "yazi": "Tarihte bugün, yıl 1812.",
+  "ara": "old london"
+ },
+ "02-08": {
+  "baslik": "Jules Verne doğdu",
+  "yazi": "Tarihte bugün, yıl 1828.",
+  "ara": "hot air balloon"
+ },
+ "02-09": {
+  "baslik": "Beatles, Ed Sullivan Show'a çıktı",
+  "yazi": "Tarihte bugün, yıl 1964.",
+  "ara": "vintage microphone"
+ },
+ "02-10": {
+  "baslik": "Deep Blue, Kasparov'a karşı bir oyun kazandı",
+  "yazi": "Tarihte bugün, yıl 1996.",
+  "ara": "chess"
+ },
+ "02-11": {
+  "baslik": "Bilimde Kadın ve Kız Çocukları Günü",
+  "yazi": "Bilim merakla büyür.",
+  "ara": "woman scientist laboratory"
+ },
+ "02-12": {
+  "baslik": "Charles Darwin doğdu",
+  "yazi": "Tarihte bugün, yıl 1809.",
+  "ara": "galapagos"
+ },
+ "02-13": {
+  "baslik": "Dünya Radyo Günü",
+  "yazi": "Bir ses, binlerce eve ulaşır.",
+  "ara": "vintage radio"
+ },
+ "02-14": {
+  "baslik": "Sevgililer Günü",
+  "yazi": "Sevdiklerine bir güzel söz söyle.",
+  "ara": "red roses"
+ },
+ "02-15": {
+  "baslik": "Galileo Galilei doğdu",
+  "yazi": "Tarihte bugün, yıl 1564.",
+  "ara": "telescope"
+ },
+ "02-16": {
+  "baslik": "Fidel Castro Küba başbakanı oldu",
+  "yazi": "Tarihte bugün, yıl 1959.",
+  "ara": "havana"
+ },
+ "02-17": {
+  "baslik": "Türk Medeni Kanunu kabul edildi",
+  "yazi": "Tarihte bugün, yıl 1926.",
+  "ara": "law books"
+ },
+ "02-18": {
+  "baslik": "Plüton keşfedildi",
+  "yazi": "Tarihte bugün, yıl 1930.",
+  "ara": "planet space"
+ },
+ "02-19": {
+  "baslik": "Kopernik doğdu",
+  "yazi": "Tarihte bugün, yıl 1473.",
+  "ara": "solar system"
+ },
+ "02-20": {
+  "baslik": "John Glenn Dünya yörüngesinde dolaştı",
+  "yazi": "Tarihte bugün, yıl 1962.",
+  "ara": "earth orbit"
+ },
+ "02-21": {
+  "baslik": "Uluslararası Anadili Günü",
+  "yazi": "Her dil ayrı bir dünya.",
+  "ara": "old books letters"
+ },
+ "02-22": {
+  "baslik": "İzciliğin kurucusu Baden-Powell doğdu",
+  "yazi": "Tarihte bugün, yıl 1857.",
+  "ara": "camping tent"
+ },
+ "02-23": {
+  "baslik": "Besteci Handel doğdu",
+  "yazi": "Tarihte bugün, yıl 1685.",
+  "ara": "orchestra"
+ },
+ "02-24": {
+  "baslik": "Steve Jobs doğdu",
+  "yazi": "Tarihte bugün, yıl 1955.",
+  "ara": "computer desk"
+ },
+ "02-25": {
+  "baslik": "Ressam Renoir doğdu",
+  "yazi": "Tarihte bugün, yıl 1841.",
+  "ara": "oil painting"
+ },
+ "02-26": {
+  "baslik": "Victor Hugo doğdu",
+  "yazi": "Tarihte bugün, yıl 1802.",
+  "ara": "paris"
+ },
+ "02-27": {
+  "baslik": "Oyuncu Elizabeth Taylor doğdu",
+  "yazi": "Tarihte bugün, yıl 1932.",
+  "ara": "cinema lights"
+ },
+ "02-28": {
+  "baslik": "DNA'nın çift sarmal yapısı bulundu",
+  "yazi": "Tarihte bugün, yıl 1953.",
+  "ara": "dna"
+ },
+ "02-29": {
+  "baslik": "Agadir depremi yaşandı",
+  "yazi": "Tarihte bugün, yıl 1960.",
+  "ara": "candle"
+ },
+ "03-01": {
+  "baslik": "Yellowstone ilk millî park oldu",
+  "yazi": "Tarihte bugün, yıl 1872.",
+  "ara": "yellowstone"
+ },
+ "03-02": {
+  "baslik": "Concorde ilk uçuşunu yaptı",
+  "yazi": "Tarihte bugün, yıl 1969.",
+  "ara": "airplane sky"
+ },
+ "03-03": {
+  "baslik": "Alexander Graham Bell doğdu",
+  "yazi": "Tarihte bugün, yıl 1847.",
+  "ara": "vintage telephone"
+ },
+ "03-04": {
+  "baslik": "Besteci Vivaldi doğdu",
+  "yazi": "Tarihte bugün, yıl 1678.",
+  "ara": "venice"
+ },
+ "03-05": {
+  "baslik": "Besteci Prokofiev hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1953.",
+  "ara": "piano"
+ },
+ "03-06": {
+  "baslik": "Michelangelo doğdu",
+  "yazi": "Tarihte bugün, yıl 1475.",
+  "ara": "marble statue"
+ },
+ "03-07": {
+  "baslik": "Bell telefon patentini aldı",
+  "yazi": "Tarihte bugün, yıl 1876.",
+  "ara": "old telephone"
+ },
+ "03-08": {
+  "baslik": "Dünya Kadınlar Günü",
+  "yazi": "Eşitlik herkes için.",
+  "ara": "women together"
+ },
+ "03-09": {
+  "baslik": "Barbie bebek tanıtıldı",
+  "yazi": "Tarihte bugün, yıl 1959.",
+  "ara": "toys"
+ },
+ "03-10": {
+  "baslik": "İlk anlaşılır telefon konuşması yapıldı",
+  "yazi": "Tarihte bugün, yıl 1876.",
+  "ara": "telephone"
+ },
+ "03-11": {
+  "baslik": "Frankenstein romanı ilk kez yayımlandı",
+  "yazi": "Tarihte bugün, yıl 1818.",
+  "ara": "gothic library"
+ },
+ "03-12": {
+  "baslik": "İstiklal Marşı kabul edildi",
+  "yazi": "Tarihte bugün, yıl 1921.",
+  "ara": "turkish flag"
+ },
+ "03-13": {
+  "baslik": "Uranüs keşfedildi",
+  "yazi": "Tarihte bugün, yıl 1781.",
+  "ara": "planet telescope"
+ },
+ "03-14": {
+  "baslik": "Tıp Bayramı",
+  "yazi": "Sağlık çalışanlarına teşekkürler.",
+  "ara": "doctor stethoscope"
+ },
+ "03-15": {
+  "baslik": "Kolomb ilk seferinden İspanya'ya döndü",
+  "yazi": "Tarihte bugün, yıl 1493.",
+  "ara": "sailing ship"
+ },
+ "03-16": {
+  "baslik": "İlk sıvı yakıtlı roket fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1926.",
+  "ara": "rocket"
+ },
+ "03-17": {
+  "baslik": "Lastik bant patenti alındı",
+  "yazi": "Tarihte bugün, yıl 1845.",
+  "ara": "rubber bands"
+ },
+ "03-18": {
+  "baslik": "Çanakkale Zaferi",
+  "yazi": "Şehitlerimizi saygıyla anıyoruz.",
+  "ara": "canakkale martyrs memorial"
+ },
+ "03-19": {
+  "baslik": "Sydney Liman Köprüsü açıldı",
+  "yazi": "Tarihte bugün, yıl 1932.",
+  "ara": "sydney harbour bridge"
+ },
+ "03-20": {
+  "baslik": "Uluslararası Mutluluk Günü",
+  "yazi": "Bugün seni ne gülümsetti?",
+  "ara": "happy people smiling"
+ },
+ "03-21": {
+  "baslik": "Dünya Ormancılık Günü",
+  "yazi": "Bir ağaç, bir nefes.",
+  "ara": "forest sunlight"
+ },
+ "03-22": {
+  "baslik": "Dünya Su Günü",
+  "yazi": "Her damla değerli.",
+  "ara": "water drop"
+ },
+ "03-23": {
+  "baslik": "İlk yolcu asansörü New York'ta kuruldu",
+  "yazi": "Tarihte bugün, yıl 1857.",
+  "ara": "elevator"
+ },
+ "03-24": {
+  "baslik": "Verem basilinin keşfi açıklandı",
+  "yazi": "Tarihte bugün, yıl 1882.",
+  "ara": "microscope"
+ },
+ "03-25": {
+  "baslik": "Roma Antlaşması imzalandı",
+  "yazi": "Tarihte bugün, yıl 1957.",
+  "ara": "rome"
+ },
+ "03-26": {
+  "baslik": "Beethoven hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1827.",
+  "ara": "piano keys"
+ },
+ "03-27": {
+  "baslik": "X ışınlarını bulan Röntgen doğdu",
+  "yazi": "Tarihte bugün, yıl 1845.",
+  "ara": "x ray"
+ },
+ "03-28": {
+  "baslik": "Yazar Maksim Gorki doğdu",
+  "yazi": "Tarihte bugün, yıl 1868.",
+  "ara": "russian winter"
+ },
+ "03-29": {
+  "baslik": "Mariner 10 Merkür'e yaklaştı",
+  "yazi": "Tarihte bugün, yıl 1974.",
+  "ara": "mercury planet"
+ },
+ "03-30": {
+  "baslik": "Vincent van Gogh doğdu",
+  "yazi": "Tarihte bugün, yıl 1853.",
+  "ara": "sunflowers"
+ },
+ "03-31": {
+  "baslik": "Eyfel Kulesi açıldı",
+  "yazi": "Tarihte bugün, yıl 1889.",
+  "ara": "eiffel tower"
+ },
+ "04-01": {
+  "baslik": "Apple kuruldu",
+  "yazi": "Tarihte bugün, yıl 1976.",
+  "ara": "computer"
+ },
+ "04-02": {
+  "baslik": "Masalcı Andersen doğdu",
+  "yazi": "Tarihte bugün, yıl 1805.",
+  "ara": "fairytale book"
+ },
+ "04-03": {
+  "baslik": "İlk cep telefonu görüşmesi yapıldı",
+  "yazi": "Tarihte bugün, yıl 1973.",
+  "ara": "old mobile phone"
+ },
+ "04-04": {
+  "baslik": "Microsoft kuruldu",
+  "yazi": "Tarihte bugün, yıl 1975.",
+  "ara": "programming"
+ },
+ "04-05": {
+  "baslik": "Avrupalılar Paskalya Adası'na ulaştı",
+  "yazi": "Tarihte bugün, yıl 1722.",
+  "ara": "easter island"
+ },
+ "04-06": {
+  "baslik": "İlk modern Olimpiyatlar Atina'da başladı",
+  "yazi": "Tarihte bugün, yıl 1896.",
+  "ara": "athens stadium"
+ },
+ "04-07": {
+  "baslik": "Dünya Sağlık Günü",
+  "yazi": "Kendine iyi bak.",
+  "ara": "healthy morning walk"
+ },
+ "04-08": {
+  "baslik": "Milo Venüsü bulundu",
+  "yazi": "Tarihte bugün, yıl 1820.",
+  "ara": "greek statue"
+ },
+ "04-09": {
+  "baslik": "Bilinen en eski ses kaydı yapıldı",
+  "yazi": "Tarihte bugün, yıl 1860.",
+  "ara": "sound wave"
+ },
+ "04-10": {
+  "baslik": "Titanic ilk seferine çıktı",
+  "yazi": "Tarihte bugün, yıl 1912.",
+  "ara": "ocean liner"
+ },
+ "04-11": {
+  "baslik": "Apollo 13 fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1970.",
+  "ara": "rocket launch"
+ },
+ "04-12": {
+  "baslik": "Gagarin uzaya çıkan ilk insan oldu",
+  "yazi": "Tarihte bugün, yıl 1961.",
+  "ara": "astronaut earth"
+ },
+ "04-13": {
+  "baslik": "Apollo 13'te oksijen tankı patladı",
+  "yazi": "Tarihte bugün, yıl 1970.",
+  "ara": "spacecraft"
+ },
+ "04-14": {
+  "baslik": "Webster sözlüğü yayımlandı",
+  "yazi": "Tarihte bugün, yıl 1828.",
+  "ara": "dictionary"
+ },
+ "04-15": {
+  "baslik": "Leonardo da Vinci doğdu",
+  "yazi": "Tarihte bugün, yıl 1452.",
+  "ara": "renaissance art"
+ },
+ "04-16": {
+  "baslik": "Charlie Chaplin doğdu",
+  "yazi": "Tarihte bugün, yıl 1889.",
+  "ara": "bowler hat"
+ },
+ "04-17": {
+  "baslik": "Apollo 13 ekibi Dünya'ya döndü",
+  "yazi": "Tarihte bugün, yıl 1970.",
+  "ara": "ocean capsule"
+ },
+ "04-18": {
+  "baslik": "Albert Einstein hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1955.",
+  "ara": "chalkboard physics"
+ },
+ "04-19": {
+  "baslik": "İlk uzay istasyonu Salyut 1 fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1971.",
+  "ara": "space station"
+ },
+ "04-20": {
+  "baslik": "Curie'ler radyum tuzunu ayrıştırdı",
+  "yazi": "Tarihte bugün, yıl 1902.",
+  "ara": "laboratory"
+ },
+ "04-21": {
+  "baslik": "II. Elizabeth doğdu",
+  "yazi": "Tarihte bugün, yıl 1926.",
+  "ara": "london"
+ },
+ "04-22": {
+  "baslik": "Dünya Günü",
+  "yazi": "Başka bir evimiz yok.",
+  "ara": "planet earth"
+ },
+ "04-23": {
+  "baslik": "23 Nisan",
+  "yazi": "Ulusal Egemenlik ve Çocuk Bayramı kutlu olsun.",
+  "ara": "turkish flag children"
+ },
+ "04-24": {
+  "baslik": "Hubble Uzay Teleskobu fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1990.",
+  "ara": "nebula"
+ },
+ "04-25": {
+  "baslik": "DNA çift sarmalı makalesi yayımlandı",
+  "yazi": "Tarihte bugün, yıl 1953.",
+  "ara": "dna"
+ },
+ "04-26": {
+  "baslik": "Shakespeare vaftiz edildi",
+  "yazi": "Tarihte bugün, yıl 1564.",
+  "ara": "theatre stage"
+ },
+ "04-27": {
+  "baslik": "Telgrafın mucidi Morse doğdu",
+  "yazi": "Tarihte bugün, yıl 1791.",
+  "ara": "telegraph"
+ },
+ "04-28": {
+  "baslik": "Kon-Tiki seferi başladı",
+  "yazi": "Tarihte bugün, yıl 1947.",
+  "ara": "raft ocean"
+ },
+ "04-29": {
+  "baslik": "Caz ustası Duke Ellington doğdu",
+  "yazi": "Tarihte bugün, yıl 1899.",
+  "ara": "jazz"
+ },
+ "04-30": {
+  "baslik": "World Wide Web herkese açıldı",
+  "yazi": "Tarihte bugün, yıl 1993.",
+  "ara": "internet network"
+ },
+ "05-01": {
+  "baslik": "Emek ve Dayanışma Günü",
+  "yazi": "Alın teri döken herkese selam.",
+  "ara": "workers hands"
+ },
+ "05-02": {
+  "baslik": "Leonardo da Vinci hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1519.",
+  "ara": "italian landscape"
+ },
+ "05-03": {
+  "baslik": "Machiavelli doğdu",
+  "yazi": "Tarihte bugün, yıl 1469.",
+  "ara": "florence"
+ },
+ "05-04": {
+  "baslik": "Panama Kanalı'nda ABD çalışmaları başladı",
+  "yazi": "Tarihte bugün, yıl 1904.",
+  "ara": "panama canal"
+ },
+ "05-05": {
+  "baslik": "Alan Shepard uzaya çıkan ilk Amerikalı oldu",
+  "yazi": "Tarihte bugün, yıl 1961.",
+  "ara": "rocket"
+ },
+ "05-06": {
+  "baslik": "Sigmund Freud doğdu",
+  "yazi": "Tarihte bugün, yıl 1856.",
+  "ara": "vintage study"
+ },
+ "05-07": {
+  "baslik": "Beethoven'ın 9. Senfonisi ilk kez çalındı",
+  "yazi": "Tarihte bugün, yıl 1824.",
+  "ara": "orchestra"
+ },
+ "05-08": {
+  "baslik": "Kızılhaç fikrinin öncüsü Dunant doğdu",
+  "yazi": "Tarihte bugün, yıl 1828.",
+  "ara": "helping hands"
+ },
+ "05-09": {
+  "baslik": "Schuman Bildirisi açıklandı",
+  "yazi": "Tarihte bugün, yıl 1950.",
+  "ara": "european flags"
+ },
+ "05-10": {
+  "baslik": "ABD'yi bir baştan bir başa bağlayan demiryolu tamamlandı",
+  "yazi": "Tarihte bugün, yıl 1869.",
+  "ara": "old railway"
+ },
+ "05-11": {
+  "baslik": "Deep Blue, Kasparov'u maçta yendi",
+  "yazi": "Tarihte bugün, yıl 1997.",
+  "ara": "chess board"
+ },
+ "05-12": {
+  "baslik": "Florence Nightingale doğdu",
+  "yazi": "Tarihte bugün, yıl 1820.",
+  "ara": "nurse"
+ },
+ "05-13": {
+  "baslik": "İlk Formula 1 şampiyona yarışı yapıldı",
+  "yazi": "Tarihte bugün, yıl 1950.",
+  "ara": "race car"
+ },
+ "05-14": {
+  "baslik": "Jenner ilk çiçek aşısını denedi",
+  "yazi": "Tarihte bugün, yıl 1796.",
+  "ara": "vaccine"
+ },
+ "05-15": {
+  "baslik": "Mickey Mouse ilk kez bir filmde gösterildi",
+  "yazi": "Tarihte bugün, yıl 1928.",
+  "ara": "animation drawing"
+ },
+ "05-16": {
+  "baslik": "İlk Oscar ödülleri verildi",
+  "yazi": "Tarihte bugün, yıl 1929.",
+  "ara": "red carpet"
+ },
+ "05-17": {
+  "baslik": "Uluslararası Telgraf Birliği kuruldu",
+  "yazi": "Tarihte bugün, yıl 1865.",
+  "ara": "radio tower"
+ },
+ "05-18": {
+  "baslik": "Şair Ömer Hayyam doğdu",
+  "yazi": "Tarihte bugün, yıl 1048.",
+  "ara": "persian architecture"
+ },
+ "05-19": {
+  "baslik": "19 Mayıs",
+  "yazi": "Atatürk'ü Anma, Gençlik ve Spor Bayramı kutlu olsun.",
+  "ara": "turkish flag youth"
+ },
+ "05-20": {
+  "baslik": "Kot pantolonun patenti alındı",
+  "yazi": "Tarihte bugün, yıl 1873.",
+  "ara": "denim jeans"
+ },
+ "05-21": {
+  "baslik": "Lindbergh Atlantik'i tek başına uçarak geçti",
+  "yazi": "Tarihte bugün, yıl 1927.",
+  "ara": "vintage airplane"
+ },
+ "05-22": {
+  "baslik": "Sherlock Holmes'un yazarı Conan Doyle doğdu",
+  "yazi": "Tarihte bugün, yıl 1859.",
+  "ara": "detective magnifying glass"
+ },
+ "05-23": {
+  "baslik": "Bilim insanı Linnaeus doğdu",
+  "yazi": "Tarihte bugün, yıl 1707.",
+  "ara": "botany plants"
+ },
+ "05-24": {
+  "baslik": "İlk şehirlerarası telgraf mesajı gönderildi",
+  "yazi": "Tarihte bugün, yıl 1844.",
+  "ara": "telegraph"
+ },
+ "05-25": {
+  "baslik": "İlk Star Wars filmi gösterime girdi",
+  "yazi": "Tarihte bugün, yıl 1977.",
+  "ara": "starry sky"
+ },
+ "05-26": {
+  "baslik": "Dracula romanı yayımlandı",
+  "yazi": "Tarihte bugün, yıl 1897.",
+  "ara": "castle night"
+ },
+ "05-27": {
+  "baslik": "Golden Gate Köprüsü açıldı",
+  "yazi": "Tarihte bugün, yıl 1937.",
+  "ara": "golden gate"
+ },
+ "05-28": {
+  "baslik": "Volkswagen şirketi kuruldu",
+  "yazi": "Tarihte bugün, yıl 1937.",
+  "ara": "classic beetle car"
+ },
+ "05-29": {
+  "baslik": "İstanbul'un Fethi",
+  "yazi": "Tarihte bugün, yıl 1453.",
+  "ara": "istanbul"
+ },
+ "05-30": {
+  "baslik": "Fransa'da ilk haftalık gazetelerden La Gazette çıktı",
+  "yazi": "Tarihte bugün, yıl 1631.",
+  "ara": "old newspaper"
+ },
+ "05-31": {
+  "baslik": "Big Ben çalışmaya başladı",
+  "yazi": "Tarihte bugün, yıl 1859.",
+  "ara": "big ben"
+ },
+ "06-01": {
+  "baslik": "Beatles'ın Sgt. Pepper albümü çıktı",
+  "yazi": "Tarihte bugün, yıl 1967.",
+  "ara": "vinyl record"
+ },
+ "06-02": {
+  "baslik": "II. Elizabeth taç giydi",
+  "yazi": "Tarihte bugün, yıl 1953.",
+  "ara": "crown"
+ },
+ "06-03": {
+  "baslik": "Nâzım Hikmet hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1963.",
+  "ara": "poetry"
+ },
+ "06-04": {
+  "baslik": "Montgolfier kardeşler balon uçurdu",
+  "yazi": "Tarihte bugün, yıl 1783.",
+  "ara": "hot air balloon"
+ },
+ "06-05": {
+  "baslik": "Dünya Çevre Günü",
+  "yazi": "Doğayı korumak elimizde.",
+  "ara": "green nature"
+ },
+ "06-06": {
+  "baslik": "Tetris ortaya çıktı",
+  "yazi": "Tarihte bugün, yıl 1984.",
+  "ara": "retro game"
+ },
+ "06-07": {
+  "baslik": "Ressam Gauguin doğdu",
+  "yazi": "Tarihte bugün, yıl 1848.",
+  "ara": "tropical painting"
+ },
+ "06-08": {
+  "baslik": "Orwell'in 1984 romanı yayımlandı",
+  "yazi": "Tarihte bugün, yıl 1949.",
+  "ara": "books"
+ },
+ "06-09": {
+  "baslik": "Donald Duck ilk kez göründü",
+  "yazi": "Tarihte bugün, yıl 1934.",
+  "ara": "duck pond"
+ },
+ "06-10": {
+  "baslik": "İlk Oxford-Cambridge kürek yarışı yapıldı",
+  "yazi": "Tarihte bugün, yıl 1829.",
+  "ara": "rowing"
+ },
+ "06-11": {
+  "baslik": "Deniz araştırmacısı Cousteau doğdu",
+  "yazi": "Tarihte bugün, yıl 1910.",
+  "ara": "scuba diving"
+ },
+ "06-12": {
+  "baslik": "Anne Frank doğdu",
+  "yazi": "Tarihte bugün, yıl 1929.",
+  "ara": "diary"
+ },
+ "06-13": {
+  "baslik": "Pioneer 10 Neptün yörüngesinin ötesine geçti",
+  "yazi": "Tarihte bugün, yıl 1983.",
+  "ara": "deep space"
+ },
+ "06-14": {
+  "baslik": "Fizikçi Coulomb doğdu",
+  "yazi": "Tarihte bugün, yıl 1736.",
+  "ara": "electricity"
+ },
+ "06-15": {
+  "baslik": "Magna Carta mühürlendi",
+  "yazi": "Tarihte bugün, yıl 1215.",
+  "ara": "old manuscript"
+ },
+ "06-16": {
+  "baslik": "Tereşkova uzaya çıkan ilk kadın oldu",
+  "yazi": "Tarihte bugün, yıl 1963.",
+  "ara": "astronaut woman"
+ },
+ "06-17": {
+  "baslik": "Özgürlük Heykeli New York'a ulaştı",
+  "yazi": "Tarihte bugün, yıl 1885.",
+  "ara": "statue of liberty"
+ },
+ "06-18": {
+  "baslik": "Sally Ride uzaya çıktı",
+  "yazi": "Tarihte bugün, yıl 1983.",
+  "ara": "space shuttle"
+ },
+ "06-19": {
+  "baslik": "Blaise Pascal doğdu",
+  "yazi": "Tarihte bugün, yıl 1623.",
+  "ara": "mathematics"
+ },
+ "06-20": {
+  "baslik": "Savannah, Atlantik'i geçen ilk buharlı gemilerden oldu",
+  "yazi": "Tarihte bugün, yıl 1819.",
+  "ara": "steamship"
+ },
+ "06-21": {
+  "baslik": "Uzunçalar plak tanıtıldı",
+  "yazi": "Tarihte bugün, yıl 1948.",
+  "ara": "record player"
+ },
+ "06-22": {
+  "baslik": "Galileo Engizisyon önünde yargılandı",
+  "yazi": "Tarihte bugün, yıl 1633.",
+  "ara": "old library"
+ },
+ "06-23": {
+  "baslik": "Bilgisayar biliminin öncüsü Turing doğdu",
+  "yazi": "Tarihte bugün, yıl 1912.",
+  "ara": "vintage computer"
+ },
+ "06-24": {
+  "baslik": "İlk ünlü uçan daire ihbarı yapıldı",
+  "yazi": "Tarihte bugün, yıl 1947.",
+  "ara": "night sky"
+ },
+ "06-25": {
+  "baslik": "Yazar George Orwell doğdu",
+  "yazi": "Tarihte bugün, yıl 1903.",
+  "ara": "typewriter"
+ },
+ "06-26": {
+  "baslik": "İlk barkod kasada okutuldu",
+  "yazi": "Tarihte bugün, yıl 1974.",
+  "ara": "barcode scanner"
+ },
+ "06-27": {
+  "baslik": "İlk ATM Londra'da kullanıma girdi",
+  "yazi": "Tarihte bugün, yıl 1967.",
+  "ara": "atm"
+ },
+ "06-28": {
+  "baslik": "Jean-Jacques Rousseau doğdu",
+  "yazi": "Tarihte bugün, yıl 1712.",
+  "ara": "countryside"
+ },
+ "06-29": {
+  "baslik": "Küçük Prens'in yazarı Saint-Exupéry doğdu",
+  "yazi": "Tarihte bugün, yıl 1900.",
+  "ara": "desert stars"
+ },
+ "06-30": {
+  "baslik": "Einstein özel görelilik makalesini gönderdi",
+  "yazi": "Tarihte bugün, yıl 1905.",
+  "ara": "physics"
+ },
+ "07-01": {
+  "baslik": "Sony Walkman satışa çıktı",
+  "yazi": "Tarihte bugün, yıl 1979.",
+  "ara": "cassette player"
+ },
+ "07-02": {
+  "baslik": "Yazar Hermann Hesse doğdu",
+  "yazi": "Tarihte bugün, yıl 1877.",
+  "ara": "lake reading"
+ },
+ "07-03": {
+  "baslik": "Yazar Franz Kafka doğdu",
+  "yazi": "Tarihte bugün, yıl 1883.",
+  "ara": "prague"
+ },
+ "07-04": {
+  "baslik": "ABD Bağımsızlık Bildirgesi kabul edildi",
+  "yazi": "Tarihte bugün, yıl 1776.",
+  "ara": "fireworks"
+ },
+ "07-05": {
+  "baslik": "Koyun Dolly doğdu",
+  "yazi": "Tarihte bugün, yıl 1996.",
+  "ara": "sheep"
+ },
+ "07-06": {
+  "baslik": "Kuduz aşısı ilk kez bir çocuğa uygulandı",
+  "yazi": "Tarihte bugün, yıl 1885.",
+  "ara": "vaccine"
+ },
+ "07-07": {
+  "baslik": "Besteci Mahler doğdu",
+  "yazi": "Tarihte bugün, yıl 1860.",
+  "ara": "concert hall"
+ },
+ "07-08": {
+  "baslik": "Vasco da Gama Hindistan seferine çıktı",
+  "yazi": "Tarihte bugün, yıl 1497.",
+  "ara": "caravel ship"
+ },
+ "07-09": {
+  "baslik": "İlk Wimbledon turnuvası başladı",
+  "yazi": "Tarihte bugün, yıl 1877.",
+  "ara": "tennis"
+ },
+ "07-10": {
+  "baslik": "Nikola Tesla doğdu",
+  "yazi": "Tarihte bugün, yıl 1856.",
+  "ara": "electric lightning"
+ },
+ "07-11": {
+  "baslik": "Dünya nüfusu 5 milyara ulaştı",
+  "yazi": "Tarihte bugün, yıl 1987.",
+  "ara": "crowd city"
+ },
+ "07-12": {
+  "baslik": "Şair Pablo Neruda doğdu",
+  "yazi": "Tarihte bugün, yıl 1904.",
+  "ara": "chile coast"
+ },
+ "07-13": {
+  "baslik": "Live Aid konseri düzenlendi",
+  "yazi": "Tarihte bugün, yıl 1985.",
+  "ara": "concert crowd"
+ },
+ "07-14": {
+  "baslik": "Bastille baskını yaşandı",
+  "yazi": "Tarihte bugün, yıl 1789.",
+  "ara": "paris"
+ },
+ "07-15": {
+  "baslik": "Demokrasi ve Millî Birlik Günü",
+  "yazi": "Şehitlerimizi saygıyla anıyoruz.",
+  "ara": "turkish flag"
+ },
+ "07-16": {
+  "baslik": "Apollo 11 fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1969.",
+  "ara": "saturn rocket"
+ },
+ "07-17": {
+  "baslik": "Disneyland açıldı",
+  "yazi": "Tarihte bugün, yıl 1955.",
+  "ara": "amusement park"
+ },
+ "07-18": {
+  "baslik": "Nelson Mandela doğdu",
+  "yazi": "Tarihte bugün, yıl 1918.",
+  "ara": "south africa"
+ },
+ "07-19": {
+  "baslik": "Ressam Degas doğdu",
+  "yazi": "Tarihte bugün, yıl 1834.",
+  "ara": "ballet"
+ },
+ "07-20": {
+  "baslik": "İnsan ilk kez Ay'a ayak bastı",
+  "yazi": "Tarihte bugün, yıl 1969.",
+  "ara": "moon footprint"
+ },
+ "07-21": {
+  "baslik": "Yazar Hemingway doğdu",
+  "yazi": "Tarihte bugün, yıl 1899.",
+  "ara": "fishing boat"
+ },
+ "07-22": {
+  "baslik": "Wiley Post tek başına dünya turunu tamamladı",
+  "yazi": "Tarihte bugün, yıl 1933.",
+  "ara": "propeller plane"
+ },
+ "07-23": {
+  "baslik": "Hale-Bopp kuyruklu yıldızı keşfedildi",
+  "yazi": "Tarihte bugün, yıl 1995.",
+  "ara": "comet"
+ },
+ "07-24": {
+  "baslik": "Lozan Antlaşması imzalandı",
+  "yazi": "Tarihte bugün, yıl 1923.",
+  "ara": "lausanne"
+ },
+ "07-25": {
+  "baslik": "İlk tüp bebek doğdu",
+  "yazi": "Tarihte bugün, yıl 1978.",
+  "ara": "baby hands"
+ },
+ "07-26": {
+  "baslik": "Yazar Bernard Shaw doğdu",
+  "yazi": "Tarihte bugün, yıl 1856.",
+  "ara": "theatre"
+ },
+ "07-27": {
+  "baslik": "İnsülin ilk kez ayrıştırıldı",
+  "yazi": "Tarihte bugün, yıl 1921.",
+  "ara": "laboratory"
+ },
+ "07-28": {
+  "baslik": "Bach hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1750.",
+  "ara": "church organ"
+ },
+ "07-29": {
+  "baslik": "NASA'yı kuran yasa imzalandı",
+  "yazi": "Tarihte bugün, yıl 1958.",
+  "ara": "space"
+ },
+ "07-30": {
+  "baslik": "İlk FIFA Dünya Kupası'nın finali oynandı",
+  "yazi": "Tarihte bugün, yıl 1930.",
+  "ara": "football stadium"
+ },
+ "07-31": {
+  "baslik": "Yazar Primo Levi doğdu",
+  "yazi": "Tarihte bugün, yıl 1919.",
+  "ara": "notebook"
+ },
+ "08-01": {
+  "baslik": "Oksijen gazı elde edildi",
+  "yazi": "Tarihte bugün, yıl 1774.",
+  "ara": "fresh air"
+ },
+ "08-02": {
+  "baslik": "Alexander Graham Bell hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1922.",
+  "ara": "telephone"
+ },
+ "08-03": {
+  "baslik": "Kolomb ilk seferine çıktı",
+  "yazi": "Tarihte bugün, yıl 1492.",
+  "ara": "sailing"
+ },
+ "08-04": {
+  "baslik": "Louis Armstrong doğdu",
+  "yazi": "Tarihte bugün, yıl 1901.",
+  "ara": "trumpet"
+ },
+ "08-05": {
+  "baslik": "İlk elektrikli trafik ışıklarından biri kuruldu",
+  "yazi": "Tarihte bugün, yıl 1914.",
+  "ara": "traffic light"
+ },
+ "08-06": {
+  "baslik": "İlk web sitesi herkese duyuruldu",
+  "yazi": "Tarihte bugün, yıl 1991.",
+  "ara": "website code"
+ },
+ "08-07": {
+  "baslik": "Explorer 6 fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1959.",
+  "ara": "satellite"
+ },
+ "08-08": {
+  "baslik": "Edison teksir makinesi patenti aldı",
+  "yazi": "Tarihte bugün, yıl 1876.",
+  "ara": "vintage office"
+ },
+ "08-09": {
+  "baslik": "Pisa Kulesi'nin yapımı başladı",
+  "yazi": "Tarihte bugün, yıl 1173.",
+  "ara": "pisa tower"
+ },
+ "08-10": {
+  "baslik": "Macellan seferi Sevilla'dan yola çıktı",
+  "yazi": "Tarihte bugün, yıl 1519.",
+  "ara": "galleon"
+ },
+ "08-11": {
+  "baslik": "Avrupa'da tam güneş tutulması yaşandı",
+  "yazi": "Tarihte bugün, yıl 1999.",
+  "ara": "solar eclipse"
+ },
+ "08-12": {
+  "baslik": "IBM PC tanıtıldı",
+  "yazi": "Tarihte bugün, yıl 1981.",
+  "ara": "retro computer"
+ },
+ "08-13": {
+  "baslik": "Yönetmen Hitchcock doğdu",
+  "yazi": "Tarihte bugün, yıl 1899.",
+  "ara": "film noir"
+ },
+ "08-14": {
+  "baslik": "Japonya teslim olacağını açıkladı",
+  "yazi": "Tarihte bugün, yıl 1945.",
+  "ara": "peace dove"
+ },
+ "08-15": {
+  "baslik": "Panama Kanalı açıldı",
+  "yazi": "Tarihte bugün, yıl 1914.",
+  "ara": "canal ship"
+ },
+ "08-16": {
+  "baslik": "Arabistanlı Lawrence doğdu",
+  "yazi": "Tarihte bugün, yıl 1888.",
+  "ara": "desert"
+ },
+ "08-17": {
+  "baslik": "Marmara depremini saygıyla anıyoruz",
+  "yazi": "Tarihte bugün, yıl 1999.",
+  "ara": "candle memorial"
+ },
+ "08-18": {
+  "baslik": "Cengiz Han hayatını kaybetti",
+  "yazi": "Tarihte bugün, yıl 1227.",
+  "ara": "mongolia steppe"
+ },
+ "08-19": {
+  "baslik": "Fotoğrafın icadı dünyaya açıklandı",
+  "yazi": "Tarihte bugün, yıl 1839.",
+  "ara": "antique camera"
+ },
+ "08-20": {
+  "baslik": "Voyager 2 fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1977.",
+  "ara": "space probe"
+ },
+ "08-21": {
+  "baslik": "Mona Lisa Louvre'dan çalındı",
+  "yazi": "Tarihte bugün, yıl 1911.",
+  "ara": "louvre"
+ },
+ "08-22": {
+  "baslik": "İlk Cenevre Sözleşmesi imzalandı",
+  "yazi": "Tarihte bugün, yıl 1864.",
+  "ara": "geneva"
+ },
+ "08-23": {
+  "baslik": "Ay yörüngesinden ilk Dünya fotoğrafı",
+  "yazi": "Tarihte bugün, yıl 1966.",
+  "ara": "earth from moon"
+ },
+ "08-24": {
+  "baslik": "Ukrayna bağımsızlığını ilan etti",
+  "yazi": "Tarihte bugün, yıl 1991.",
+  "ara": "wheat field"
+ },
+ "08-25": {
+  "baslik": "Voyager 2 Neptün'ün yanından geçti",
+  "yazi": "Tarihte bugün, yıl 1989.",
+  "ara": "neptune"
+ },
+ "08-26": {
+  "baslik": "Malazgirt Zaferi",
+  "yazi": "Tarihte bugün, yıl 1071.",
+  "ara": "anatolia horses"
+ },
+ "08-27": {
+  "baslik": "Krakatoa yanardağı patladı",
+  "yazi": "Tarihte bugün, yıl 1883.",
+  "ara": "volcano"
+ },
+ "08-28": {
+  "baslik": "Martin Luther King hayalini anlattı",
+  "yazi": "Tarihte bugün, yıl 1963.",
+  "ara": "crowd monument"
+ },
+ "08-29": {
+  "baslik": "Nanking Antlaşması imzalandı",
+  "yazi": "Tarihte bugün, yıl 1842.",
+  "ara": "chinese junk boat"
+ },
+ "08-30": {
+  "baslik": "30 Ağustos Zafer Bayramı",
+  "yazi": "Zafer Bayramımız kutlu olsun.",
+  "ara": "turkish flag sky"
+ },
+ "08-31": {
+  "baslik": "Edison film kamerası patentini aldı",
+  "yazi": "Tarihte bugün, yıl 1897.",
+  "ara": "film camera"
+ },
+ "09-01": {
+  "baslik": "II. Dünya Savaşı başladı",
+  "yazi": "Tarihte bugün, yıl 1939.",
+  "ara": "memorial"
+ },
+ "09-02": {
+  "baslik": "II. Dünya Savaşı resmen sona erdi",
+  "yazi": "Tarihte bugün, yıl 1945.",
+  "ara": "peace"
+ },
+ "09-03": {
+  "baslik": "Viking 2 Mars'a indi",
+  "yazi": "Tarihte bugün, yıl 1976.",
+  "ara": "mars surface"
+ },
+ "09-04": {
+  "baslik": "Google kuruldu",
+  "yazi": "Tarihte bugün, yıl 1998.",
+  "ara": "search laptop"
+ },
+ "09-05": {
+  "baslik": "Voyager 1 fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1977.",
+  "ara": "galaxy"
+ },
+ "09-06": {
+  "baslik": "İlk dünya turunu yapan gemi döndü",
+  "yazi": "Tarihte bugün, yıl 1522.",
+  "ara": "old ship"
+ },
+ "09-07": {
+  "baslik": "Brezilya bağımsızlığını ilan etti",
+  "yazi": "Tarihte bugün, yıl 1822.",
+  "ara": "rio"
+ },
+ "09-08": {
+  "baslik": "Davud heykeli Floransa'da açıldı",
+  "yazi": "Tarihte bugün, yıl 1504.",
+  "ara": "florence statue"
+ },
+ "09-09": {
+  "baslik": "Tolstoy doğdu",
+  "yazi": "Tarihte bugün, yıl 1828.",
+  "ara": "russian countryside"
+ },
+ "09-10": {
+  "baslik": "Dikiş makinesi patenti alındı",
+  "yazi": "Tarihte bugün, yıl 1846.",
+  "ara": "sewing machine"
+ },
+ "09-11": {
+  "baslik": "Yazar D. H. Lawrence doğdu",
+  "yazi": "Tarihte bugün, yıl 1885.",
+  "ara": "meadow"
+ },
+ "09-12": {
+  "baslik": "Lascaux mağara resimleri bulundu",
+  "yazi": "Tarihte bugün, yıl 1940.",
+  "ara": "cave painting"
+ },
+ "09-13": {
+  "baslik": "Çikolata üreticisi Hershey doğdu",
+  "yazi": "Tarihte bugün, yıl 1857.",
+  "ara": "chocolate"
+ },
+ "09-14": {
+  "baslik": "Kâşif Humboldt doğdu",
+  "yazi": "Tarihte bugün, yıl 1769.",
+  "ara": "expedition mountains"
+ },
+ "09-15": {
+  "baslik": "Fleming penisilini fark etti",
+  "yazi": "Tarihte bugün, yıl 1928.",
+  "ara": "petri dish"
+ },
+ "09-16": {
+  "baslik": "General Motors kuruldu",
+  "yazi": "Tarihte bugün, yıl 1908.",
+  "ara": "classic cars"
+ },
+ "09-17": {
+  "baslik": "ABD Anayasası imzalandı",
+  "yazi": "Tarihte bugün, yıl 1787.",
+  "ara": "quill document"
+ },
+ "09-18": {
+  "baslik": "New York Times yayın hayatına başladı",
+  "yazi": "Tarihte bugün, yıl 1851.",
+  "ara": "newspaper"
+ },
+ "09-19": {
+  "baslik": "Buz Adam Ötzi bulundu",
+  "yazi": "Tarihte bugün, yıl 1991.",
+  "ara": "alps glacier"
+ },
+ "09-20": {
+  "baslik": "Macellan okyanusa açıldı",
+  "yazi": "Tarihte bugün, yıl 1519.",
+  "ara": "open sea"
+ },
+ "09-21": {
+  "baslik": "Dünya Barış Günü",
+  "yazi": "Barış her yerde, herkes için.",
+  "ara": "white dove"
+ },
+ "09-22": {
+  "baslik": "Bilim insanı Faraday doğdu",
+  "yazi": "Tarihte bugün, yıl 1791.",
+  "ara": "electric coil"
+ },
+ "09-23": {
+  "baslik": "Neptün keşfedildi",
+  "yazi": "Tarihte bugün, yıl 1846.",
+  "ara": "blue planet"
+ },
+ "09-24": {
+  "baslik": "Yazar Scott Fitzgerald doğdu",
+  "yazi": "Tarihte bugün, yıl 1896.",
+  "ara": "art deco"
+ },
+ "09-25": {
+  "baslik": "Balboa Büyük Okyanus'u gördü",
+  "yazi": "Tarihte bugün, yıl 1513.",
+  "ara": "pacific ocean"
+ },
+ "09-26": {
+  "baslik": "Türk Dil Kurultayı toplandı",
+  "yazi": "Tarihte bugün, yıl 1932.",
+  "ara": "turkish books"
+ },
+ "09-27": {
+  "baslik": "İlk buharlı yolcu treni yolculuğu yapıldı",
+  "yazi": "Tarihte bugün, yıl 1825.",
+  "ara": "steam train"
+ },
+ "09-28": {
+  "baslik": "Fatih William İngiltere'ye çıktı",
+  "yazi": "Tarihte bugün, yıl 1066.",
+  "ara": "medieval castle"
+ },
+ "09-29": {
+  "baslik": "CERN kuruldu",
+  "yazi": "Tarihte bugün, yıl 1954.",
+  "ara": "particle accelerator"
+ },
+ "09-30": {
+  "baslik": "Oyuncu James Dean'i anıyoruz",
+  "yazi": "Tarihte bugün, yıl 1955.",
+  "ara": "vintage cinema"
+ },
+ "10-01": {
+  "baslik": "Ford Model T satışa çıktı",
+  "yazi": "Tarihte bugün, yıl 1908.",
+  "ara": "vintage ford"
+ },
+ "10-02": {
+  "baslik": "Mahatma Gandhi doğdu",
+  "yazi": "Tarihte bugün, yıl 1869.",
+  "ara": "india"
+ },
+ "10-03": {
+  "baslik": "Almanya yeniden birleşti",
+  "yazi": "Tarihte bugün, yıl 1990.",
+  "ara": "berlin gate"
+ },
+ "10-04": {
+  "baslik": "Hayvanları Koruma Günü",
+  "yazi": "Onlar da bu dünyanın sahibi.",
+  "ara": "cat and dog"
+ },
+ "10-05": {
+  "baslik": "İlk James Bond filmi gösterime girdi",
+  "yazi": "Tarihte bugün, yıl 1962.",
+  "ara": "tuxedo"
+ },
+ "10-06": {
+  "baslik": "Moulin Rouge açıldı",
+  "yazi": "Tarihte bugün, yıl 1889.",
+  "ara": "paris night"
+ },
+ "10-07": {
+  "baslik": "Ay'ın uzak yüzü ilk kez fotoğraflandı",
+  "yazi": "Tarihte bugün, yıl 1959.",
+  "ara": "moon"
+ },
+ "10-08": {
+  "baslik": "Büyük Chicago yangını başladı",
+  "yazi": "Tarihte bugün, yıl 1871.",
+  "ara": "chicago"
+ },
+ "10-09": {
+  "baslik": "Evrensel Posta Birliği kuruldu",
+  "yazi": "Tarihte bugün, yıl 1874.",
+  "ara": "letters mailbox"
+ },
+ "10-10": {
+  "baslik": "Dünya Ruh Sağlığı Günü",
+  "yazi": "Kendine de sevdiklerine de “Nasılsın?” diye sormayı unutma.",
+  "ara": "calm sunrise person"
+ },
+ "10-11": {
+  "baslik": "Apollo 7 fırlatıldı",
+  "yazi": "Tarihte bugün, yıl 1968.",
+  "ara": "rocket"
+ },
+ "10-12": {
+  "baslik": "Kolomb Amerika kıtasına ulaştı",
+  "yazi": "Tarihte bugün, yıl 1492.",
+  "ara": "island beach"
+ },
+ "10-13": {
+  "baslik": "Ankara başkent oldu",
+  "yazi": "Tarihte bugün, yıl 1923.",
+  "ara": "ankara"
+ },
+ "10-14": {
+  "baslik": "Ses hızı ilk kez aşıldı",
+  "yazi": "Tarihte bugün, yıl 1947.",
+  "ara": "jet plane"
+ },
+ "10-15": {
+  "baslik": "Gregoryen takvim uygulanmaya başladı",
+  "yazi": "Tarihte bugün, yıl 1582.",
+  "ara": "old calendar"
+ },
+ "10-16": {
+  "baslik": "Disney şirketi kuruldu",
+  "yazi": "Tarihte bugün, yıl 1923.",
+  "ara": "animation studio"
+ },
+ "10-17": {
+  "baslik": "Al Capone vergi suçundan mahkûm edildi",
+  "yazi": "Tarihte bugün, yıl 1931.",
+  "ara": "courtroom"
+ },
+ "10-18": {
+  "baslik": "BBC kuruldu",
+  "yazi": "Tarihte bugün, yıl 1922.",
+  "ara": "radio studio"
+ },
+ "10-19": {
+  "baslik": "Yorktown'da İngilizler teslim oldu",
+  "yazi": "Tarihte bugün, yıl 1781.",
+  "ara": "old cannon"
+ },
+ "10-20": {
+  "baslik": "Sydney Opera Binası açıldı",
+  "yazi": "Tarihte bugün, yıl 1973.",
+  "ara": "sydney opera"
+ },
+ "10-21": {
+  "baslik": "Edison uzun süre yanan ampulü denedi",
+  "yazi": "Tarihte bugün, yıl 1879.",
+  "ara": "light bulb"
+ },
+ "10-22": {
+  "baslik": "İlk paraşüt atlayışı yapıldı",
+  "yazi": "Tarihte bugün, yıl 1797.",
+  "ara": "parachute"
+ },
+ "10-23": {
+  "baslik": "İlk iPod tanıtıldı",
+  "yazi": "Tarihte bugün, yıl 2001.",
+  "ara": "earphones"
+ },
+ "10-24": {
+  "baslik": "Birleşmiş Milletler kuruldu",
+  "yazi": "Tarihte bugün, yıl 1945.",
+  "ara": "united nations flags"
+ },
+ "10-25": {
+  "baslik": "Pablo Picasso doğdu",
+  "yazi": "Tarihte bugün, yıl 1881.",
+  "ara": "paint palette"
+ },
+ "10-26": {
+  "baslik": "İngiltere Futbol Federasyonu kuruldu",
+  "yazi": "Tarihte bugün, yıl 1863.",
+  "ara": "football"
+ },
+ "10-27": {
+  "baslik": "New York metrosu açıldı",
+  "yazi": "Tarihte bugün, yıl 1904.",
+  "ara": "subway"
+ },
+ "10-28": {
+  "baslik": "Özgürlük Heykeli açıldı",
+  "yazi": "Tarihte bugün, yıl 1886.",
+  "ara": "statue of liberty"
+ },
+ "10-29": {
+  "baslik": "29 Ekim Cumhuriyet Bayramı",
+  "yazi": "Cumhuriyetimiz kutlu olsun.",
+  "ara": "turkish flag celebration"
+ },
+ "10-30": {
+  "baslik": "Dünyalar Savaşı radyoda yayımlandı",
+  "yazi": "Tarihte bugün, yıl 1938.",
+  "ara": "old radio"
+ },
+ "10-31": {
+  "baslik": "Luther 95 tezini yayımladı",
+  "yazi": "Tarihte bugün, yıl 1517.",
+  "ara": "church door"
+ },
+ "11-01": {
+  "baslik": "Yeni Türk harfleri kanunu kabul edildi",
+  "yazi": "Tarihte bugün, yıl 1928.",
+  "ara": "alphabet letters"
+ },
+ "11-02": {
+  "baslik": "BBC düzenli televizyon yayınına başladı",
+  "yazi": "Tarihte bugün, yıl 1936.",
+  "ara": "retro tv"
+ },
+ "11-03": {
+  "baslik": "Laika uzaya gönderildi",
+  "yazi": "Tarihte bugün, yıl 1957.",
+  "ara": "dog stars"
+ },
+ "11-04": {
+  "baslik": "Tutankhamun'un mezarı bulundu",
+  "yazi": "Tarihte bugün, yıl 1922.",
+  "ara": "egypt pyramid"
+ },
+ "11-05": {
+  "baslik": "Londra'daki Barut Komplosu ortaya çıktı",
+  "yazi": "Tarihte bugün, yıl 1605.",
+  "ara": "london parliament"
+ },
+ "11-06": {
+  "baslik": "Basketbolun mucidi Naismith doğdu",
+  "yazi": "Tarihte bugün, yıl 1861.",
+  "ara": "basketball"
+ },
+ "11-07": {
+  "baslik": "Marie Curie doğdu",
+  "yazi": "Tarihte bugün, yıl 1867.",
+  "ara": "science lab"
+ },
+ "11-08": {
+  "baslik": "X ışınları keşfedildi",
+  "yazi": "Tarihte bugün, yıl 1895.",
+  "ara": "x ray"
+ },
+ "11-09": {
+  "baslik": "Berlin Duvarı açıldı",
+  "yazi": "Tarihte bugün, yıl 1989.",
+  "ara": "berlin wall"
+ },
+ "11-10": {
+  "baslik": "10 Kasım",
+  "yazi": "Gazi Mustafa Kemal Atatürk'ü saygıyla anıyoruz.",
+  "ara": "anitkabir"
+ },
+ "11-11": {
+  "baslik": "I. Dünya Savaşı'nda ateşkes sağlandı",
+  "yazi": "Tarihte bugün, yıl 1918.",
+  "ara": "poppy field"
+ },
+ "11-12": {
+  "baslik": "Philae kuyruklu yıldıza indi",
+  "yazi": "Tarihte bugün, yıl 2014.",
+  "ara": "comet"
+ },
+ "11-13": {
+  "baslik": "Define Adası'nın yazarı Stevenson doğdu",
+  "yazi": "Tarihte bugün, yıl 1850.",
+  "ara": "treasure map"
+ },
+ "11-14": {
+  "baslik": "Nellie Bly dünya turuna çıktı",
+  "yazi": "Tarihte bugün, yıl 1889.",
+  "ara": "vintage suitcase"
+ },
+ "11-15": {
+  "baslik": "KKTC ilan edildi",
+  "yazi": "Tarihte bugün, yıl 1983.",
+  "ara": "cyprus coast"
+ },
+ "11-16": {
+  "baslik": "UNESCO'nun kuruluş sözleşmesi imzalandı",
+  "yazi": "Tarihte bugün, yıl 1945.",
+  "ara": "ancient ruins"
+ },
+ "11-17": {
+  "baslik": "Süveyş Kanalı açıldı",
+  "yazi": "Tarihte bugün, yıl 1869.",
+  "ara": "cargo ship canal"
+ },
+ "11-18": {
+  "baslik": "Mickey'nin Steamboat Willie filmi gösterildi",
+  "yazi": "Tarihte bugün, yıl 1928.",
+  "ara": "steamboat"
+ },
+ "11-19": {
+  "baslik": "Pelé 1000. golünü attı",
+  "yazi": "Tarihte bugün, yıl 1969.",
+  "ara": "soccer goal"
+ },
+ "11-20": {
+  "baslik": "Dünya Çocuk Hakları Günü",
+  "yazi": "Her çocuk güvende büyümeli.",
+  "ara": "children playing"
+ },
+ "11-21": {
+  "baslik": "Edison fonografı duyurdu",
+  "yazi": "Tarihte bugün, yıl 1877.",
+  "ara": "gramophone"
+ },
+ "11-22": {
+  "baslik": "John F. Kennedy suikastı",
+  "yazi": "Tarihte bugün, yıl 1963.",
+  "ara": "capitol"
+ },
+ "11-23": {
+  "baslik": "Doctor Who yayına başladı",
+  "yazi": "Tarihte bugün, yıl 1963.",
+  "ara": "police box"
+ },
+ "11-24": {
+  "baslik": "Öğretmenler Günü",
+  "yazi": "Emeği geçen tüm öğretmenlere teşekkürler.",
+  "ara": "teacher classroom"
+ },
+ "11-25": {
+  "baslik": "Einstein genel göreliliği sundu",
+  "yazi": "Tarihte bugün, yıl 1915.",
+  "ara": "space time"
+ },
+ "11-26": {
+  "baslik": "Tutankhamun'un mezar odasına bakıldı",
+  "yazi": "Tarihte bugün, yıl 1922.",
+  "ara": "pharaoh"
+ },
+ "11-27": {
+  "baslik": "Alfred Nobel vasiyetini imzaladı",
+  "yazi": "Tarihte bugün, yıl 1895.",
+  "ara": "medal"
+ },
+ "11-28": {
+  "baslik": "Macellan Büyük Okyanus'a çıktı",
+  "yazi": "Tarihte bugün, yıl 1520.",
+  "ara": "ocean sunset"
+ },
+ "11-29": {
+  "baslik": "Fonograf ilk kez gösterildi",
+  "yazi": "Tarihte bugün, yıl 1877.",
+  "ara": "phonograph"
+ },
+ "11-30": {
+  "baslik": "Mark Twain doğdu",
+  "yazi": "Tarihte bugün, yıl 1835.",
+  "ara": "mississippi river"
+ },
+ "12-01": {
+  "baslik": "Antarktika Antlaşması imzalandı",
+  "yazi": "Tarihte bugün, yıl 1959.",
+  "ara": "antarctica"
+ },
+ "12-02": {
+  "baslik": "İlk nükleer zincirleme reaksiyon sağlandı",
+  "yazi": "Tarihte bugün, yıl 1942.",
+  "ara": "atom"
+ },
+ "12-03": {
+  "baslik": "Dünya Engelliler Günü",
+  "yazi": "Erişilebilir bir dünya herkes için.",
+  "ara": "wheelchair accessibility"
+ },
+ "12-04": {
+  "baslik": "The Observer'ın ilk sayısı çıktı",
+  "yazi": "Tarihte bugün, yıl 1791.",
+  "ara": "sunday newspaper"
+ },
+ "12-05": {
+  "baslik": "Türk kadını milletvekili seçme ve seçilme hakkı kazandı",
+  "yazi": "Tarihte bugün, yıl 1934.",
+  "ara": "ballot box"
+ },
+ "12-06": {
+  "baslik": "Edison ilk ses kaydını yaptı",
+  "yazi": "Tarihte bugün, yıl 1877.",
+  "ara": "gramophone"
+ },
+ "12-07": {
+  "baslik": "Dünya'nın ünlü Mavi Bilye fotoğrafı çekildi",
+  "yazi": "Tarihte bugün, yıl 1972.",
+  "ara": "earth from space"
+ },
+ "12-08": {
+  "baslik": "John Lennon'ı anıyoruz",
+  "yazi": "Tarihte bugün, yıl 1980.",
+  "ara": "guitar candle"
+ },
+ "12-09": {
+  "baslik": "Bilgisayar faresi tanıtıldı",
+  "yazi": "Tarihte bugün, yıl 1968.",
+  "ara": "computer mouse"
+ },
+ "12-10": {
+  "baslik": "İnsan Hakları Günü",
+  "yazi": "Herkes eşit ve özgür doğar.",
+  "ara": "diverse hands"
+ },
+ "12-11": {
+  "baslik": "UNICEF kuruldu",
+  "yazi": "Tarihte bugün, yıl 1946.",
+  "ara": "children school"
+ },
+ "12-12": {
+  "baslik": "Marconi Atlantik ötesi radyo sinyali aldı",
+  "yazi": "Tarihte bugün, yıl 1901.",
+  "ara": "radio antenna"
+ },
+ "12-13": {
+  "baslik": "Tasman Yeni Zelanda'yı gördü",
+  "yazi": "Tarihte bugün, yıl 1642.",
+  "ara": "new zealand"
+ },
+ "12-14": {
+  "baslik": "Amundsen Güney Kutbu'na ulaştı",
+  "yazi": "Tarihte bugün, yıl 1911.",
+  "ara": "south pole"
+ },
+ "12-15": {
+  "baslik": "Gustave Eiffel doğdu",
+  "yazi": "Tarihte bugün, yıl 1832.",
+  "ara": "eiffel tower"
+ },
+ "12-16": {
+  "baslik": "Beethoven'ın doğum yıl dönümü",
+  "yazi": "Tarihte bugün, yıl 1770.",
+  "ara": "classical piano"
+ },
+ "12-17": {
+  "baslik": "Wright kardeşler ilk motorlu uçuşu yaptı",
+  "yazi": "Tarihte bugün, yıl 1903.",
+  "ara": "biplane"
+ },
+ "12-18": {
+  "baslik": "Elektronu keşfeden J. J. Thomson doğdu",
+  "yazi": "Tarihte bugün, yıl 1856.",
+  "ara": "physics lab"
+ },
+ "12-19": {
+  "baslik": "Bir Noel Şarkısı yayımlandı",
+  "yazi": "Tarihte bugün, yıl 1843.",
+  "ara": "christmas books"
+ },
+ "12-20": {
+  "baslik": "Güney Carolina ABD birliğinden ayrıldı",
+  "yazi": "Tarihte bugün, yıl 1860.",
+  "ara": "old flag"
+ },
+ "12-21": {
+  "baslik": "Apollo 8 Ay'a doğru yola çıktı",
+  "yazi": "Tarihte bugün, yıl 1968.",
+  "ara": "earthrise"
+ },
+ "12-22": {
+  "baslik": "Röntgen ilk ünlü el filmini çekti",
+  "yazi": "Tarihte bugün, yıl 1895.",
+  "ara": "x ray hand"
+ },
+ "12-23": {
+  "baslik": "Transistör tanıtıldı",
+  "yazi": "Tarihte bugün, yıl 1947.",
+  "ara": "circuit board"
+ },
+ "12-24": {
+  "baslik": "Apollo 8'den Dünya doğuşu fotoğrafı",
+  "yazi": "Tarihte bugün, yıl 1968.",
+  "ara": "earthrise moon"
+ },
+ "12-25": {
+  "baslik": "1642: Newton doğdu",
+  "yazi": "Bilim tarihinin en büyük isimlerinden biri.",
+  "ara": "apple tree"
+ },
+ "12-26": {
+  "baslik": "1898: Radyumun keşfi duyuruldu",
+  "yazi": "Marie ve Pierre Curie bilime yeni bir kapı açtı.",
+  "ara": "laboratory glassware"
+ },
+ "12-27": {
+  "baslik": "1822: Louis Pasteur doğdu",
+  "yazi": "Mikrobiyolojiye yön veren bilim insanı.",
+  "ara": "microscope"
+ },
+ "12-28": {
+  "baslik": "1895: Sinema salonla buluştu",
+  "yazi": "Lumière kardeşler Paris'te ilk ücretli gösterimi yaptı.",
+  "ara": "cinema projector"
+ },
+ "12-29": {
+  "baslik": "1766: Charles Macintosh doğdu",
+  "yazi": "Su geçirmez yağmurluğun mucidi.",
+  "ara": "raincoat rain"
+ },
+ "12-30": {
+  "baslik": "1865: Rudyard Kipling doğdu",
+  "yazi": "Orman Kitabı'nın yazarı.",
+  "ara": "jungle"
+ },
+ "12-31": {
+  "baslik": "Yılbaşı Gecesi",
+  "yazi": "Bu yıldan aklında en çok ne kaldı?",
+  "ara": "new year fireworks"
+ }
+}
