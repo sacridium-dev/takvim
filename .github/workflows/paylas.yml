@@ -1,7 +1,7 @@
 name: Gunluk paylasim
 on:
   schedule:
-    - cron: "0 7 * * *"   # Türkiye saatiyle 10:00
+    - cron: "0 7 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,6 +16,5 @@ jobs:
       - run: pip install pillow requests
       - run: python post.py
         env:
-                    BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
-          
