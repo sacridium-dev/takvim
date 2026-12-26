@@ -16,6 +16,6 @@ jobs:
       - run: pip install pillow requests
       - run: python post.py
         env:
-          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+                    BUFFER_KEY: ${{ secrets.BUFFER_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           
